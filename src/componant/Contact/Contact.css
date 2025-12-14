@@ -1,0 +1,53 @@
+.contact{
+    padding-top: 120px;
+}
+form input{
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #1abc9c;
+    margin-bottom: 10px;
+}
+label{
+    color: #1abc9c;
+}
+.contact form{
+    font-size: 16px;
+}
+form button{
+    background-color: #1abc9c !important;
+}
+.w-fit{
+    width: fit-content;
+}
+.ocn-title{
+    color: #1a252f;
+}
+.contact i{
+    color: #1a252f !important;
+    text-align: center !important;
+    display: block !important;
+    
+}
+.ocn-title::after{
+    position: absolute;
+    content: "";
+    bottom: -10px;
+    left: 30px;
+    background-color: #1a252f !important;
+    height: 4px;
+    width: 110px;
+    display: block;
+}
+.w-fit{
+    width: fit-content;
+}
+.ocn-title::before{
+    position: absolute;
+    content: "";
+    bottom: -10px;
+    right: 30px;
+    background-color: #1a252f !important;
+    height: 4px;
+    width: 110px;
+    display: block;
+}

@@ -1,0 +1,31 @@
+.about{
+background-color:#1abc9c ;
+height: 80vh;
+display: flex;
+align-items: center;
+
+    }
+
+.about-dis h1::after{
+    position: absolute;
+    content: "";
+    bottom: -15px;
+    left: 40px;
+    background-color: #ffffff;
+    height: 4px;
+    width: 110px;
+    display: block;
+}
+.w-fit{
+    width: fit-content;
+}
+.about-dis h1::before{
+    position: absolute;
+    content: "";
+    bottom: -15px;
+    right: 40px;
+    background-color: #ffffff;
+    height: 4px;
+    width: 110px;
+    display: block;
+}
